@@ -58,6 +58,8 @@ services:
         # Defaults to the root — see docs/INSTALLATION.md.
         VITE_BASE_PATH: ${VITE_BASE_PATH:-/}
     restart: unless-stopped
+    ports:
+      - "3333:80"
     depends_on:
       - backend
     networks:
